@@ -285,3 +285,12 @@ footer{padding:64px 0 80px;border-top:1px solid var(--line);font-size:14px;color
 .trust-card strong{display:block;padding:12px 14px 0;font-size:15.5px;letter-spacing:-.02em}
 .trust-card span{display:block;padding:3px 14px 14px;font-size:13px;color:var(--ink-2);line-height:1.5}
 @media (max-width:960px){ .trust-list{grid-template-columns:repeat(5,170px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px} .trust-list li{scroll-snap-align:start} }
+/* 현장 노트 (2026-12-19) */
+.field-note{margin:40px 0;border:2px solid var(--accent);border-radius:var(--r);background:var(--surface);padding:26px 28px}
+.field-note .fn-kicker{font-size:14px;font-weight:700;color:var(--accent);margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.field-note h2{margin:0 0 14px;font-size:21px}
+.field-note p{font-size:16.5px;line-height:1.9;margin:0 0 10px}
+.field-note ol{margin:0 0 12px 1.3em;font-size:16.5px;line-height:1.9}
+.field-note .fn-one{padding-top:10px;border-top:1px dashed var(--line)}
+.field-note .fn-note{font-size:13px;color:var(--ink-2);margin:6px 0 0}
+@media (max-width:640px){.field-note{padding:22px 20px}}
